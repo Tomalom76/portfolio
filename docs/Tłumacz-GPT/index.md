@@ -1,4 +1,5 @@
 ### TŁUMACZ - GPT
+listopad - 2026
 
 # Opis:
 
