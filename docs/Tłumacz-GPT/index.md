@@ -12,11 +12,15 @@
 
 # Sprawy Techniczne:
 
-    Z punktu wiedzenia technicznego, chatGPT jest osadzony na modelu 6-Luna, ale można go z poziomu kodu przełączać na bardziej
-    ambitne modele takie jak Astra. Jednak podłączyć można swobodnie każdy model, aktualnie obsługiwany przez platformę OpenAI.
-    W program wbudowałem domyślnie trzy modele typu 6, razem z cennikami, gdyż program na bierząco liczy ile pieniędzy wydaliśmy
-    na konwersację. Program posiada także pamięć i zapamiętuje rozmowy zupełnie podobnie to tego co robi chatGPT na stronie www.
-    Ma również dostęp do internetu i może być na bierząco z wieloma tematami rozmów.
+    Z punktu wiedzenia technicznego, chatGPT jest osadzony na modelu 6-Luna, 
+    ale można go z poziomu kodu przełączać na bardziej ambitne modele takie 
+    jak np.Astra . Jednak podłączyć można swobodnie każdy model, aktualnie 
+    obsługiwany przez platformę OpenAI.
+    W program wbudowałem domyślnie trzy modele typu 6, razem z cennikami, 
+    gdyż program na bierząco liczy ile pieniędzy wydaliśmy na konwersację. 
+    Program posiada także pamięć i zapamiętuje rozmowy zupełnie podobnie do 
+    tego co robi chatGPT na stronie www. Ma również dostęp do internetu i 
+    może być na bierząco z wieloma tematami rozmów.
 
 
 <figure markdown="1">
@@ -24,14 +28,21 @@
   <figcaption>Przykład chatu GPT</figcaption>
 </figure>
 
-    Model głosowy opiera się na modelu *gpt-realtime-2.1-mini* i można go swobodnie przełączyć na jego wersję pełną *gpt-realtime-2.1*,
-    jednak jest ona znacznie droższa. Mimo wszystko mniejszy model spokojnie daje sobie radę z rozmową w czasie rzeczywistym na dowolny
-    temat oraz z tłumaczeniem. W programie przejść możnana niego przesuwając suwak w lewej górnej części ekranu.
-    Jest także dodany osobny licznik, ile do tej pory wydaliśmy. Oprócz tego, że jest w zakładce po lewej stronie ekranu jest także 
-    w listwie dolnej na panelu konwersacji, liczony w dolarach. Nie są to zbyt duże koszty i za przykładowe 5 dolarów, można rozmawiać
-    bardzo długo. Niestety w przypadku modelu droższego, koszt rozmów znacznie wzrasta. 
+    Model głosowy opiera się na modelu *gpt-realtime-2.1-mini* i można go 
+    swobodnie przełączyć na jego wersję pełną *gpt-realtime-2.1*, jednak 
+    jest ona znacznie droższa. Mimo wszystko mniejszy model spokojnie daje
+    sobie radę z rozmową w czasie rzeczywistym na dowolny temat oraz
+    z tłumaczeniem. 
+    W programie przejść można go uruchomić przesuwając suwak znajdujący się
+    w lewej, górnej części ekranu. Jest także dodany osobny licznik, 
+    ile do tej pory wydaliśmy. Oprócz tego, że jest w zakładce po lewej 
+    stronie ekranu, to jest także w listwie dolnej na panelu konwersacji, 
+    liczony w dolarach. Nie są to zbyt duże koszty i za przykładowe 5 dolarów, 
+    można rozmawiać bardzo długo. Niestety w przypadku modelu droższego, 
+    koszt rozmów znacznie wzrasta. 
 
 <figure markdown="1">
   <img src="https://raw.githubusercontent.com/Tomalom76/portfolio/main/docs/Tłumacz-GPT/images/pelen2.jpg" alt="Przykład chatu głosowego" width="600">
   <figcaption>Przykład chatu głosowego</figcaption>
 </figure>
+
