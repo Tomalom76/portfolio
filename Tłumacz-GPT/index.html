@@ -1018,30 +1018,31 @@ ilości jaką sami sobie przelejemy na platformę OpenAI.
 Drugi zamysł, bardziej ambitny, to stworzenie chatu głosowego, z którym będę 
 mógł rozmawiać w czasie rzeczywistym. Główny zamiar był taki by zrobić z niego
 tłumacza na bieżąco, dlatego w tytule jest Tłumacz, ale można z nim rozmawiać
-głosowo, za pośrednictwem mikrofonu, na każdy dowolny temat, także w obcym języku.
+głosowo, za pośrednictwem mikrofonu, na każdy dowolny temat, także 
+w obcym języku.
 </code></pre>
 <h1 id="sprawy-techniczne">Sprawy Techniczne:</h1>
 <pre><code>Z punktu wiedzenia technicznego, chatGPT jest osadzony na modelu 6-Luna, 
 ale można go z poziomu kodu przełączać na bardziej ambitne modele takie 
-jak np.Astra . Jednak podłączyć można swobodnie każdy model, aktualnie 
+jak np.Astra. Jednak podłączyć można swobodnie każdy model, aktualnie 
 obsługiwany przez platformę OpenAI.
 W program wbudowałem domyślnie trzy modele typu 6, razem z cennikami, 
 gdyż program na bieżąco liczy ile pieniędzy wydaliśmy na konwersację. 
 Program posiada także pamięć i zapamiętuje rozmowy zupełnie podobnie do 
-tego co robi chatGPT na stronie www. Ma również dostęp do internetu i 
-może być na bieżąco z wieloma tematami rozmów.
+tego co robi chatGPT na stronie www. Ma on również dostęp do 
+internetu i może być na bieżąco z wieloma tematami rozmów.
 </code></pre>
 <figure>
 <p><a class="glightbox" href="https://raw.githubusercontent.com/Tomalom76/portfolio/main/docs/Tłumacz-GPT/images/pelen1.jpg" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="https://raw.githubusercontent.com/Tomalom76/portfolio/main/docs/Tłumacz-GPT/images/pelen1.jpg" alt="Przykład chatu GPT" width="600"></a>
   </p>
 <figcaption>Przykład chatu GPT</figcaption>
 </figure>
-<pre><code>Model głosowy opiera się na modelu **gpt-realtime-2.1-mini** i można go 
-swobodnie przełączyć na jego wersję pełną **gpt-realtime-2.1**, jednak 
+<pre><code>Model głosowy opiera się na modelu gpt-realtime-2.1-mini i można go 
+swobodnie przełączyć na jego wersję pełną gpt-realtime-2.1, jednak 
 jest ona znacznie droższa. Mimo wszystko mniejszy model spokojnie daje
 sobie radę z rozmową w czasie rzeczywistym na dowolny temat oraz
 z tłumaczeniem. 
-W programie przejść można go uruchomić przesuwając suwak znajdujący się
+W programie, można go uruchomić przesuwając suwak znajdujący się
 w lewej, górnej części ekranu. Jest także dodany osobny licznik, 
 ile do tej pory wydaliśmy. Oprócz tego, że jest w zakładce po lewej 
 stronie ekranu, to jest także w listwie dolnej na panelu konwersacji, 
@@ -1070,7 +1071,7 @@ OpenAI. W środku wygląda on tak:
 <pre><code>Program działa na bazie środowiska python 3.11 i tę wersję środowiska
 trzeba sobie stworzyć. Następnie należy zaimportować channel conda-forge,
 oraz po kolei wszystkie biblioteki zawarte w sekcji IMPORT programu, za 
-pomocą instrukcji
+pomocą instrukcji w terminalu:
 </code></pre>
 <p>pip install [nazwa biblioteki]</p>
 <pre><code>Po takim stworzeniu środowiska program powinien poprawnie działać. Jeśli
