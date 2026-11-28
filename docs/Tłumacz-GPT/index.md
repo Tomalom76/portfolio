@@ -11,19 +11,20 @@
     Drugi zamysł, bardziej ambitny, to stworzenie chatu głosowego, z którym będę 
     mógł rozmawiać w czasie rzeczywistym. Główny zamiar był taki by zrobić z niego
     tłumacza na bieżąco, dlatego w tytule jest Tłumacz, ale można z nim rozmawiać
-    głosowo, za pośrednictwem mikrofonu, na każdy dowolny temat, także w obcym języku. 
+    głosowo, za pośrednictwem mikrofonu, na każdy dowolny temat, także 
+    w obcym języku. 
 
 # Sprawy Techniczne:
 
     Z punktu wiedzenia technicznego, chatGPT jest osadzony na modelu 6-Luna, 
     ale można go z poziomu kodu przełączać na bardziej ambitne modele takie 
-    jak np.Astra . Jednak podłączyć można swobodnie każdy model, aktualnie 
+    jak np.Astra. Jednak podłączyć można swobodnie każdy model, aktualnie 
     obsługiwany przez platformę OpenAI.
     W program wbudowałem domyślnie trzy modele typu 6, razem z cennikami, 
     gdyż program na bieżąco liczy ile pieniędzy wydaliśmy na konwersację. 
     Program posiada także pamięć i zapamiętuje rozmowy zupełnie podobnie do 
-    tego co robi chatGPT na stronie www. Ma również dostęp do internetu i 
-    może być na bieżąco z wieloma tematami rozmów.
+    tego co robi chatGPT na stronie www. Ma on również dostęp do 
+    internetu i może być na bieżąco z wieloma tematami rozmów.
 
 
 <figure markdown="1">
@@ -31,12 +32,12 @@
   <figcaption>Przykład chatu GPT</figcaption>
 </figure>
 
-    Model głosowy opiera się na modelu **gpt-realtime-2.1-mini** i można go 
-    swobodnie przełączyć na jego wersję pełną **gpt-realtime-2.1**, jednak 
+    Model głosowy opiera się na modelu gpt-realtime-2.1-mini i można go 
+    swobodnie przełączyć na jego wersję pełną gpt-realtime-2.1, jednak 
     jest ona znacznie droższa. Mimo wszystko mniejszy model spokojnie daje
     sobie radę z rozmową w czasie rzeczywistym na dowolny temat oraz
     z tłumaczeniem. 
-    W programie przejść można go uruchomić przesuwając suwak znajdujący się
+    W programie, można go uruchomić przesuwając suwak znajdujący się
     w lewej, górnej części ekranu. Jest także dodany osobny licznik, 
     ile do tej pory wydaliśmy. Oprócz tego, że jest w zakładce po lewej 
     stronie ekranu, to jest także w listwie dolnej na panelu konwersacji, 
@@ -68,7 +69,7 @@ OPENAI_API_KEY= [tu należy wstawić swój klucz OpenAI wygenerowany ze strony p
     Program działa na bazie środowiska python 3.11 i tę wersję środowiska
     trzeba sobie stworzyć. Następnie należy zaimportować channel conda-forge,
     oraz po kolei wszystkie biblioteki zawarte w sekcji IMPORT programu, za 
-    pomocą instrukcji 
+    pomocą instrukcji w terminalu:
 
 pip install [nazwa biblioteki]
 
@@ -76,5 +77,5 @@ pip install [nazwa biblioteki]
     pojawią się jakieś problemy, proszę o kontakt mailowy na adres:
 
     tmirkowski@gmail.com
-    
+
     mogę udostępnić swoje środowisko do importu. 
