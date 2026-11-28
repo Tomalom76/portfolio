@@ -16,9 +16,10 @@ theme:
 nav:
 - Home: index.md
 - Obecny projekt:
-  - "Projekt przenoszenia domen ZUS z Itanium na x86": Assecco/index.md
+  - "Projekt chatu głosowego oraz tłumacza": Tłumacz-GPT/index.md
   
 - Poprzednie projekty:
+  - "Projekt przenoszenia domen ZUS z Itanium na x86": Assecco/index.md
   - "Projekty Agentów AI - lista projektów związanych z kursem": Agenci/index.md
   - "Predykcja cen i stanów mieszkań ETAP III": Investoro3/index.md
   - "Investoro - ETAP II" : Investoro/index.md
