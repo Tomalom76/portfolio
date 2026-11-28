@@ -67,8 +67,9 @@ listopad - 2026
 
 OPENAI_API_KEY= [tu należy wstawić swój klucz OpenAI wygenerowany ze strony platformy OpenAI]
 
-    Program działa na bazie środowiska python 3.11 i tę wersję środowiska
-    trzeba sobie stworzyć. Następnie należy zaimportować channel conda-forge,
+    Program działa na bazie środowiska python 3.11 (działam w programie Conda) 
+    i tę wersję Pythona trzeba sobie stworzyć podczas tworzenia środowiska w
+    Condzie. Następnie należy zaimportować channel conda-forge,
     oraz po kolei wszystkie biblioteki zawarte w sekcji IMPORT programu, za 
     pomocą instrukcji w terminalu:
 
